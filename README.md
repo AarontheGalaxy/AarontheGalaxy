@@ -80,7 +80,7 @@
 ## Connect
 
 [![Github](https://skillicons.dev/icons?i=github)](https://github.com/AarontheGalaxy)
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/eren-taşkın-7b6229350/)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/eren-taskin-7b6229350/)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:taskineren24@gmail.com)
 
 ---
@@ -184,7 +184,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eren-taşkın-7b6229350/details/certifications/">
+  <a href="https://www.linkedin.com/in/eren-taskin-7b6229350/details/certifications/">
     <img src="https://img.shields.io/badge/View%20All%20Certifications%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
