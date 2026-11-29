@@ -12,7 +12,8 @@
   Software Engineering student at the University of Europe for Applied Sciences, Potsdam.<br/>
   I build end-to-end data pipelines with Python & SQL, automate real-world workflows with n8n,<br/>
   and build LLM-powered applications and automation workflows to explore what's possible.<br/>
-  Focused on writing clean, production-quality code — and always building something new.
+  Focused on writing clean, production-quality code, and always building something new.<br/>
+  Portfolio: <a href="https://aaronthegalaxy.github.io">aaronthegalaxy.github.io</a>
 </p>
 
 <p align="center">
@@ -23,7 +24,7 @@
 
 - I'm currently working on **data pipelines, LLM-powered apps, and automation workflows.**
 - I'm striving to learn new things every day.
-- Ask me about **Python, automation, or AI tools** — feel free to reach out via [email](mailto:taskineren24@gmail.com)!
+- Ask me about **Python, automation, or AI tools**. Feel free to reach out via [email](mailto:taskineren24@gmail.com)!
 - Fun fact: **I really love turtles!**
 
 <br>
@@ -37,40 +38,48 @@
     <td align="center" width="50%">
       <a href="https://github.com/AarontheGalaxy/MacBroom">
         <img src="https://img.shields.io/badge/MacBroom-0d1117?style=for-the-badge&logo=github&logoColor=white" /><br/>
-        <img src="https://img.shields.io/github/stars/AarontheGalaxy/MacBroom?style=flat-square&color=0e75b6" />
-        <img src="https://img.shields.io/github/forks/AarontheGalaxy/MacBroom?style=flat-square&color=0e75b6" />
         <img src="https://img.shields.io/github/languages/top/AarontheGalaxy/MacBroom?style=flat-square&color=0e75b6" />
       </a>
-      <p><sub>A lightweight macOS system cleaner and maintenance tool written entirely in Bash — no dependencies, no installs. Clears system caches, removes junk files, frees up disk space, and runs health checks, all from a single interactive terminal script. Built for speed, transparency, and full user control.</sub></p>
+      <p><sub>A lightweight macOS system cleaner and maintenance tool written entirely in Bash, with no dependencies and no installs. Clears system caches, removes junk files, frees up disk space, and runs health checks, all from a single interactive terminal script. Built for speed, transparency, and full user control.</sub></p>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/AarontheGalaxy/Briefing">
         <img src="https://img.shields.io/badge/Briefing-0d1117?style=for-the-badge&logo=github&logoColor=white" /><br/>
-        <img src="https://img.shields.io/github/stars/AarontheGalaxy/Briefing?style=flat-square&color=0e75b6&label=Stars" />
-        <img src="https://img.shields.io/github/forks/AarontheGalaxy/Briefing?style=flat-square&color=0e75b6&label=Forks" />
         <img src="https://img.shields.io/github/languages/top/AarontheGalaxy/Briefing?style=flat-square&color=0e75b6" />
       </a>
-      <p><sub>A full-stack meeting transcript analyzer built with FastAPI and React. Upload PDFs, DOCX, or plain text and get back an executive summary, action items, key decisions, and participant insights. Supports OpenAI, Anthropic, and local Ollama models — with persistent history via SQLite.</sub></p>
+      <p><sub>A full-stack meeting transcript analyzer built with FastAPI and React. Upload PDFs, DOCX, or plain text and get back an executive summary, action items, key decisions, and participant insights. Supports OpenAI, Anthropic, and local Ollama models, with persistent history via SQLite.</sub></p>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/AarontheGalaxy/AI-Tech-Radar">
         <img src="https://img.shields.io/badge/AI_Tech_Radar-0d1117?style=for-the-badge&logo=github&logoColor=white" /><br/>
-        <img src="https://img.shields.io/github/stars/AarontheGalaxy/AI-Tech-Radar?style=flat-square&color=0e75b6&label=Stars" />
-        <img src="https://img.shields.io/github/forks/AarontheGalaxy/AI-Tech-Radar?style=flat-square&color=0e75b6&label=Forks" />
         <img src="https://img.shields.io/github/languages/top/AarontheGalaxy/AI-Tech-Radar?style=flat-square&color=0e75b6" />
       </a>
-      <p><sub>An automated daily digest that scrapes, filters, and summarizes the latest AI and tech news using a local LLM via Ollama. Cuts through the noise to surface what actually matters — delivered as a clean, readable report without sending your data to any external API.</sub></p>
+      <p><sub>An automated daily digest that scrapes, filters, and summarizes the latest AI and tech news using a local LLM via Ollama. Cuts through the noise to surface what actually matters, delivered as a clean, readable report without sending your data to any external API.</sub></p>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/AarontheGalaxy/Retail-KPI-Root-Cause-Analysis">
         <img src="https://img.shields.io/badge/Retail_KPI_Root_Cause_Analysis-0d1117?style=for-the-badge&logo=github&logoColor=white" /><br/>
-        <img src="https://img.shields.io/github/stars/AarontheGalaxy/Retail-KPI-Root-Cause-Analysis?style=flat-square&color=0e75b6&label=Stars" />
-        <img src="https://img.shields.io/github/forks/AarontheGalaxy/Retail-KPI-Root-Cause-Analysis?style=flat-square&color=0e75b6&label=Forks" />
         <img src="https://img.shields.io/github/languages/top/AarontheGalaxy/Retail-KPI-Root-Cause-Analysis?style=flat-square&color=0e75b6" />
       </a>
-      <p><sub>A production-style, end-to-end 4-phase data pipeline that ingests, cleans, and analyzes 105K+ retail records. Performs statistical anomaly detection and KPI root cause analysis to identify underperforming segments — complete with automated reporting and reproducible data quality checks.</sub></p>
+      <p><sub>A production-style, end-to-end 4-phase data pipeline that ingests, cleans, and analyzes 105K+ retail records. Performs statistical anomaly detection and KPI root cause analysis to identify underperforming segments, complete with automated reporting and reproducible data quality checks.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/AarontheGalaxy/pwatch">
+        <img src="https://img.shields.io/badge/pwatch-0d1117?style=for-the-badge&logo=github&logoColor=white" /><br/>
+        <img src="https://img.shields.io/github/languages/top/AarontheGalaxy/pwatch?style=flat-square&color=0e75b6" />
+      </a>
+      <p><sub>A cross-platform terminal system monitor for macOS and Linux, written in Rust with Ratatui and Tokio. Six views on a thread-safe async architecture, 18 MB peak memory at 2.9% of one core, 47 unit tests and CI on both platforms.</sub></p>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/AarontheGalaxy/AarontheGalaxy.github.io">
+        <img src="https://img.shields.io/badge/Portfolio_Website-0d1117?style=for-the-badge&logo=github&logoColor=white" /><br/>
+        <img src="https://img.shields.io/github/languages/top/AarontheGalaxy/AarontheGalaxy.github.io?style=flat-square&color=0e75b6" />
+      </a>
+      <p><sub>My personal portfolio site, built with Astro and Tailwind CSS and deployed to GitHub Pages through GitHub Actions. Live at <a href="https://aaronthegalaxy.github.io">aaronthegalaxy.github.io</a>.</sub></p>
     </td>
   </tr>
 </table>
@@ -82,6 +91,8 @@
 [![Github](https://skillicons.dev/icons?i=github)](https://github.com/AarontheGalaxy)
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/eren-taskin-7b6229350/)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:taskineren24@gmail.com)
+
+<a href="https://aaronthegalaxy.github.io"><img src="https://img.shields.io/badge/Portfolio-aaronthegalaxy.github.io-0e75b6?style=for-the-badge&logo=astro&logoColor=white"/></a>
 
 ---
 
@@ -105,6 +116,18 @@
         <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
         <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white"/>
         <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Frameworks & Libraries</b></td>
+      <td>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+        <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Tokio-000000?style=for-the-badge&logo=rust&logoColor=white"/>
       </td>
     </tr>
     <tr>
@@ -132,6 +155,9 @@
         <img src="https://img.shields.io/badge/LLMOps-6B21A8?style=for-the-badge&logoColor=white"/>
         <img src="https://img.shields.io/badge/Prompt_Engineering-6B21A8?style=for-the-badge&logoColor=white"/>
         <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+        <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LoRA_Fine--Tuning-6B21A8?style=for-the-badge&logoColor=white"/>
       </td>
     </tr>
     <tr>
@@ -161,6 +187,7 @@
         <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
         <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
         <img src="https://img.shields.io/badge/bats--core-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+        <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
       </td>
     </tr>
   </tbody>
@@ -170,6 +197,9 @@
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MapReduce-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
