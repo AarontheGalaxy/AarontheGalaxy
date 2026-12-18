@@ -2,7 +2,7 @@
 
 <h1 align="center">Hello, I'm Eren!</h1>
 
-<p align="center"><i>Software Engineering Student &nbsp;·&nbsp; Data Pipelines &nbsp;·&nbsp; LLMs & Automation &nbsp;·&nbsp; Open to Work</i></p>
+<p align="center"><i>Software Engineering Student &nbsp;·&nbsp; Backend & Full-Stack &nbsp;·&nbsp; LLMs & Automation &nbsp;·&nbsp; Open to Work</i></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=AarontheGalaxy&theme=github-dark&hide_border=true&background=00000000" height="160"/>
@@ -10,8 +10,8 @@
 
 <p align="center">
   Software Engineering student at the University of Europe for Applied Sciences, Potsdam.<br/>
-  I build end-to-end data pipelines with Python & SQL, automate real-world workflows with n8n,<br/>
-  and build LLM-powered applications and automation workflows to explore what's possible.<br/>
+  I build backend services and full-stack web apps, systems tools in Rust and Bash,<br/>
+  and LLM-powered applications and automation workflows to explore what's possible.<br/>
   Focused on writing clean, production-quality code, and always building something new.<br/>
   Portfolio: <a href="https://aaronthegalaxy.github.io">aaronthegalaxy.github.io</a>
 </p>
@@ -22,7 +22,7 @@
   </a>
 </p>
 
-- I'm currently working on **data pipelines, LLM-powered apps, and automation workflows.**
+- I'm currently working on **backend services, LLM-powered apps, and automation workflows.**
 - I'm striving to learn new things every day.
 - Ask me about **Python, automation, or AI tools**. Feel free to reach out via [email](mailto:taskineren24@gmail.com)!
 - Fun fact: **I really love turtles!**
@@ -63,7 +63,7 @@
         <img src="https://img.shields.io/badge/Retail_KPI_Root_Cause_Analysis-0d1117?style=for-the-badge&logo=github&logoColor=white" /><br/>
         <img src="https://img.shields.io/github/languages/top/AarontheGalaxy/Retail-KPI-Root-Cause-Analysis?style=flat-square&color=0e75b6" />
       </a>
-      <p><sub>A production-style, end-to-end 4-phase data pipeline that ingests, cleans, and analyzes 105K+ retail records. Performs statistical anomaly detection and KPI root cause analysis to identify underperforming segments, complete with automated reporting and reproducible data quality checks.</sub></p>
+      <p><sub>An idempotent 4-phase pipeline in Python and SQLite that generates 105K+ synthetic retail records with an injected anomaly, loads them into an indexed database, and drills down with SQL from region and category to store and product to isolate the root cause of a KPI drop. Writes an automated report, with 18 pytest tests in CI.</sub></p>
     </td>
   </tr>
   <tr>
